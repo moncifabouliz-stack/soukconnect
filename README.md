@@ -9,6 +9,12 @@ Projet M114 INNIA — Université Hassan 1er, Settat.
 
 Projet réalisé en solo par **Mouncif Abouliz** ([@moncifabouliz-stack](https://github.com/moncifabouliz-stack)).
 
+## Prérequis et qualité
+
+- Python 3.12 ou supérieur.
+- Lancer les tests : `python -m pytest`.
+- Vérifier la qualité du code : `ruff check .` (et `ruff format --check .` pour le formatage).
+
 ## Installation
 
 ```bash
@@ -27,13 +33,6 @@ pip install -r requirements.txt
 
 ```bash
 python -m pytest
-```
-
-## Qualité du code
-
-```bash
-ruff check .
-ruff format --check .
 ```
 
 ## Structure du dépôt
