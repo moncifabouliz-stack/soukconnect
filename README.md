@@ -7,7 +7,7 @@ Projet M114 INNIA — Université Hassan 1er, Settat.
 
 ## Auteur
 
-Projet réalisé en solo par **Mouncif Abouliz** ([@moncifabouliz-stack](https://github.com/moncifabouliz-stack)).
+Projet réalisé par **Mouncif Abouliz** ([@moncifabouliz-stack](https://github.com/moncifabouliz-stack)).
 
 ## Installation
 
