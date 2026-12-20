@@ -1,0 +1,26 @@
+# Environnements virtuels
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Outils de test et de qualité
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.scannerwork/
+
+# Secrets
+.env
+
+# Front-end
+node_modules/
+dist/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
